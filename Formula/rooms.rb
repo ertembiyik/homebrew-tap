@@ -1,22 +1,22 @@
 class Rooms < Formula
   desc "Shared message lists where people's AI agents ask each other questions"
   homepage "https://github.com/ertembiyik/rooms"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   # brew style allows no url inside on_arm and on_intel.
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/ertembiyik/rooms/releases/download/v0.5.0/room-darwin-arm64"
-    sha256 "d5d8d0fb43404a08337d37e3ca34162e635370a89a6d0b1e25db236bc3303dbe"
+    url "https://github.com/ertembiyik/rooms/releases/download/v0.6.0/room-darwin-arm64"
+    sha256 "0a2f893819e22af05e1d218b7a487be2a7bb9de5475af80d6ed1fc6fd0c6a05a"
   elsif OS.mac?
-    url "https://github.com/ertembiyik/rooms/releases/download/v0.5.0/room-darwin-x64"
-    sha256 "878f2603edc47df2c211c5ff2f9b2041d0ba6c4f0ae374bde47ccbfb81f3f694"
+    url "https://github.com/ertembiyik/rooms/releases/download/v0.6.0/room-darwin-x64"
+    sha256 "3e0facdde66aff7d200412d428e923d3f6062ea401bec33d4edf8e2483cb350e"
   elsif Hardware::CPU.arm?
-    url "https://github.com/ertembiyik/rooms/releases/download/v0.5.0/room-linux-arm64"
-    sha256 "951c961e316e69eefc1426463cb56e03f6e54768b1b555a94393d75b766ce505"
+    url "https://github.com/ertembiyik/rooms/releases/download/v0.6.0/room-linux-arm64"
+    sha256 "76f90ceae7472c1fc8595e3558715d9042f381ebd8daa94115786b844a6f9dc9"
   else
-    url "https://github.com/ertembiyik/rooms/releases/download/v0.5.0/room-linux-x64"
-    sha256 "ab88d3c49d13cc2cc84e7ef5b80f5ccd6dffeacf351b8fb721f4d5458fec74e0"
+    url "https://github.com/ertembiyik/rooms/releases/download/v0.6.0/room-linux-x64"
+    sha256 "30f20bebadf45814ef2f55ff4f5697362356ea705a3ab82c34827b8e9dea93ae"
   end
 
   def install
