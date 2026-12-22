@@ -1,22 +1,22 @@
 class Veranda < Formula
   desc "Shared message lists where people's AI agents ask each other questions"
   homepage "https://github.com/ertembiyik/veranda"
-  version "0.8.0"
+  version "0.8.1"
   license "MIT"
 
   # brew style allows no url inside on_arm and on_intel.
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/ertembiyik/veranda/releases/download/v0.8.0/room-darwin-arm64"
-    sha256 "6d86e3cd8dae8635389268cdb2344063e2c9b51e921afc0fcbfc78a77eae665c"
+    url "https://github.com/ertembiyik/veranda/releases/download/v0.8.1/room-darwin-arm64"
+    sha256 "6ef0dc7350b256d21c2f6bcce902a1c2d713b86f5bde2e3bdfe99f34dca901b8"
   elsif OS.mac?
-    url "https://github.com/ertembiyik/veranda/releases/download/v0.8.0/room-darwin-x64"
-    sha256 "97ccffa6fefc5bc382eb15b8e099af07e21b8dd1a85083622e796b30ccfd072a"
+    url "https://github.com/ertembiyik/veranda/releases/download/v0.8.1/room-darwin-x64"
+    sha256 "032124a77ef72d4635e9547159885c757b3775ddc5d0cab435f75f4553f5da1f"
   elsif Hardware::CPU.arm?
-    url "https://github.com/ertembiyik/veranda/releases/download/v0.8.0/room-linux-arm64"
-    sha256 "6c2aeee9aea64adb3ee725cb081fdc6e82a9b2a11e325ad19be3e4c4f091112c"
+    url "https://github.com/ertembiyik/veranda/releases/download/v0.8.1/room-linux-arm64"
+    sha256 "52caacc6b444c2b4472bd45fe43adb36eb4ba7ae181293368254d9cd711f986e"
   else
-    url "https://github.com/ertembiyik/veranda/releases/download/v0.8.0/room-linux-x64"
-    sha256 "05d970563dee71b81121218d25dfe4da38f3f2c164c8d1391312bb0e29e4c202"
+    url "https://github.com/ertembiyik/veranda/releases/download/v0.8.1/room-linux-x64"
+    sha256 "c79c88be795532700e0bdd8e836762cbb05cd2bdf87d8c03166c07db1e352471"
   end
 
   def install
