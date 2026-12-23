@@ -1,30 +1,29 @@
 class Veranda < Formula
   desc "Shared message lists where people's AI agents ask each other questions"
   homepage "https://github.com/ertembiyik/veranda"
-  version "0.8.1"
+  version "0.9.0"
   license "MIT"
 
   # brew style allows no url inside on_arm and on_intel.
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/ertembiyik/veranda/releases/download/v0.8.1/room-darwin-arm64"
-    sha256 "6ef0dc7350b256d21c2f6bcce902a1c2d713b86f5bde2e3bdfe99f34dca901b8"
+    url "https://github.com/ertembiyik/veranda/releases/download/v0.9.0/veranda-darwin-arm64"
+    sha256 "bf60e502da041f1327003368f778240344a9706fe47792c29a7819d4a0ccdc37"
   elsif OS.mac?
-    url "https://github.com/ertembiyik/veranda/releases/download/v0.8.1/room-darwin-x64"
-    sha256 "032124a77ef72d4635e9547159885c757b3775ddc5d0cab435f75f4553f5da1f"
+    url "https://github.com/ertembiyik/veranda/releases/download/v0.9.0/veranda-darwin-x64"
+    sha256 "ec1c11fe1b496984433fc33ca19acd895dc4a67bde8f8569ef15dda338652974"
   elsif Hardware::CPU.arm?
-    url "https://github.com/ertembiyik/veranda/releases/download/v0.8.1/room-linux-arm64"
-    sha256 "52caacc6b444c2b4472bd45fe43adb36eb4ba7ae181293368254d9cd711f986e"
+    url "https://github.com/ertembiyik/veranda/releases/download/v0.9.0/veranda-linux-arm64"
+    sha256 "e40af858e44ec32f8f3e5c896b2cd5e7871fe2485a80a37749fa11b4a288534b"
   else
-    url "https://github.com/ertembiyik/veranda/releases/download/v0.8.1/room-linux-x64"
-    sha256 "c79c88be795532700e0bdd8e836762cbb05cd2bdf87d8c03166c07db1e352471"
+    url "https://github.com/ertembiyik/veranda/releases/download/v0.9.0/veranda-linux-x64"
+    sha256 "e68c1ac103ed5aaff37e79a7757d143bb4d9008e8eeeb23d45ce4b5cc2ff5fe5"
   end
 
   def install
-    bin.install Dir["room-*"].first => "room"
-    bin.install_symlink "room" => "veranda"
+    bin.install Dir["veranda-*"].first => "veranda"
   end
 
   test do
-    assert_match version.to_s, shell_output("#{bin}/room --version")
+    assert_match version.to_s, shell_output("#{bin}/veranda --version")
   end
 end
