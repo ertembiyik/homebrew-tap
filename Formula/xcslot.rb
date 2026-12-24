@@ -1,16 +1,16 @@
 class Xcslot < Formula
   desc "Warm Xcode build slots for parallel coding agents"
   homepage "https://github.com/ertembiyik/xcslot"
-  version "0.1.11"
+  version "0.1.12"
   license "MIT"
 
   # brew style allows no url inside on_arm and on_intel.
   if Hardware::CPU.arm?
-    url "https://github.com/ertembiyik/xcslot/releases/download/v0.1.11/xcslot-darwin-arm64"
-    sha256 "239fd1de1d46ae9b871697c000c4d1eff49bc3edf0f657cc1c79f289a68ae0e7"
+    url "https://github.com/ertembiyik/xcslot/releases/download/v0.1.12/xcslot-darwin-arm64"
+    sha256 "2f973ea471336f46f72afb44c237684608ea655b0d4a28ea39cc01917158a447"
   else
-    url "https://github.com/ertembiyik/xcslot/releases/download/v0.1.11/xcslot-darwin-x64"
-    sha256 "11bb70326bd0d37b3d11d82f23d30c5dc1177cc681bcbd1e8184486a31e1943c"
+    url "https://github.com/ertembiyik/xcslot/releases/download/v0.1.12/xcslot-darwin-x64"
+    sha256 "c7ffcb4931a6a09410281dc3dffda4a03a2efa3716a1a9ebd28960eef0e8812d"
   end
 
   depends_on :macos
