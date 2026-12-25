@@ -1,22 +1,22 @@
 class Veranda < Formula
   desc "Shared message lists where people's AI agents ask each other questions"
   homepage "https://github.com/ertembiyik/veranda"
-  version "0.9.0"
+  version "0.10.0"
   license "MIT"
 
   # brew style allows no url inside on_arm and on_intel.
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/ertembiyik/veranda/releases/download/v0.9.0/veranda-darwin-arm64"
-    sha256 "bf60e502da041f1327003368f778240344a9706fe47792c29a7819d4a0ccdc37"
+    url "https://github.com/ertembiyik/veranda/releases/download/v0.10.0/veranda-darwin-arm64"
+    sha256 "c2252d830e0b59db51ccaf3e33456b1015ae3bc6702c3476b3a7226d08f77387"
   elsif OS.mac?
-    url "https://github.com/ertembiyik/veranda/releases/download/v0.9.0/veranda-darwin-x64"
-    sha256 "ec1c11fe1b496984433fc33ca19acd895dc4a67bde8f8569ef15dda338652974"
+    url "https://github.com/ertembiyik/veranda/releases/download/v0.10.0/veranda-darwin-x64"
+    sha256 "8e8002dbf62733a9459b8cb25f8ce7e23d10abf3a9ddc796fa6efd7ac8d53e15"
   elsif Hardware::CPU.arm?
-    url "https://github.com/ertembiyik/veranda/releases/download/v0.9.0/veranda-linux-arm64"
-    sha256 "e40af858e44ec32f8f3e5c896b2cd5e7871fe2485a80a37749fa11b4a288534b"
+    url "https://github.com/ertembiyik/veranda/releases/download/v0.10.0/veranda-linux-arm64"
+    sha256 "ef2dddffa252d0fe70a4f6a37fed6f0c7e5e443a022dc1ca39ab4637d8a63b48"
   else
-    url "https://github.com/ertembiyik/veranda/releases/download/v0.9.0/veranda-linux-x64"
-    sha256 "e68c1ac103ed5aaff37e79a7757d143bb4d9008e8eeeb23d45ce4b5cc2ff5fe5"
+    url "https://github.com/ertembiyik/veranda/releases/download/v0.10.0/veranda-linux-x64"
+    sha256 "14518ae2340285b4fe09f82ea5a8b807d2a893b1a67ce5e4a901b939e0e218e4"
   end
 
   def install
